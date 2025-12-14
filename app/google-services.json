@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "616425224948",
+    "project_id": "threeditys",
+    "storage_bucket": "threeditys.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:616425224948:android:905bb3c2dff99031cf7ca1",
+        "android_client_info": {
+          "package_name": "com.example.threeditysapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCF2rIcUoFZoNQ66fguX-I9ynrOInFHCpw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

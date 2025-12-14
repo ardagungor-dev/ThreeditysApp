@@ -1,0 +1,32 @@
+
+
+{  "Users": {
+    "kullanici_uid_1": {
+      "email": "ardagungor88@gmail.com",
+      "rol": "admin"
+    },
+    "kullanici_uid_2": {
+      "email": "damlacansy925@gmail.com",
+      "rol": "user"
+    }
+  },
+  "Urunler": {
+    "urun_id_1": {
+      "ad": "Batman Figürü",
+      "fiyat": 500,
+      "stok": 50
+    },
+    "urun_id_2": {
+      "ad": "Vazo",
+      "fiyat": 150,
+      "stok": 20
+    }
+  },
+  "Siparisler": {
+    "siparis_id_1": {
+      "musteriAdi": "Ahmet",
+      "tutar": 500,
+      "durum": "Hazırlanıyor"
+    }
+  }
+}
